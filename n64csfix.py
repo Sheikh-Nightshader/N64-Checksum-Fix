@@ -40,6 +40,6 @@ def fix_crc_please(path):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        print("Usage: python3 n64csfixer.py rom.z64")
+        print("Usage: python3 n64csfix.py rom.z64")
         sys.exit(1)
     fix_crc_please(sys.argv[1])
