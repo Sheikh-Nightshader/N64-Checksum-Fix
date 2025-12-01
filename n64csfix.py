@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# nintendo64 Checksum Fix
+#nintendo64 Checksum Fix
 #Sheikh Nightshader
 import sys
 import struct
