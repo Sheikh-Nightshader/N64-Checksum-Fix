@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-#Nintendo64 Checksum Fix by, Sheikh Nightshader
+# nintendo64 Checksum Fix
+#Sheikh Nightshader
 import sys
 import struct
 
-def fix_crc(path):
+def fix_crc_please(path):
     with open(path, "rb") as f:
         rom = bytearray(f.read())
 
@@ -39,6 +40,6 @@ def fix_crc(path):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2:
-        print("Usage: python3 n64csfix.py rom.z64")
+        print("Usage: python3 n64csfixer.py rom.z64")
         sys.exit(1)
-    fix_crc(sys.argv[1])
+    fix_crc_please(sys.argv[1])
